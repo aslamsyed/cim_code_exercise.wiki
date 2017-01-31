@@ -75,7 +75,7 @@ http://ec2-35-166-199-169.us-west-2.compute.amazonaws.com:8080/active/ads/100   
   }
 ]
 
-## GET All Active Ads API 
+## GET All Ads API 
 http://ec2-35-166-199-169.us-west-2.compute.amazonaws.com:8080/ads/all     `(Return all the ads in the database)`
 ### Method: GET
 ### Response:[
