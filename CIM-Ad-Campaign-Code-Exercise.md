@@ -75,7 +75,7 @@ http://ec2-35-166-199-169.us-west-2.compute.amazonaws.com:8080/active/ads/100   
   }
 ]
 
-## GET Active Ads By PartnerId API 
+## GET All Active Ads API 
 http://ec2-35-166-199-169.us-west-2.compute.amazonaws.com:8080/ads/all     `(Return all the ads in the database)`
 ### Method: GET
 ### Response:[
