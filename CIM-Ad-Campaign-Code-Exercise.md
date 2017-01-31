@@ -19,6 +19,7 @@ http://ec2-35-166-199-169.us-west-2.compute.amazonaws.com:8080/ad      `(Can't c
 
 http://ec2-35-166-199-169.us-west-2.compute.amazonaws.com:8080/ad?multiple=true   `(Can create multiple ads using same partnerId)`
 #### Method: POST
+#### Description: Ad will be active based on the duration in seconds we passed in request body. For eg: If we pass "duration":10 in request that means the ad will be active only for 10 seconds
 #### Request Body:
 {
 "partner_id" : "100",
