@@ -10,7 +10,7 @@ This application can be deployed easily in Pivotal Cloud Foundary. We can create
 
 ### * Add a URL to return a list of all campaigns as JSON.
 > Created a REST end point which returns all the campaigns
-
+> http://ec2-35-166-199-169.us-west-2.compute.amazonaws.com:8080/ads/all
 
 ### * Add support for multiple ad campaigns per partner.
 > Add a request parameter to the POST Ad Campaign API which will allow to add multiple ads to the partnerId like below
