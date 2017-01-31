@@ -13,7 +13,7 @@ Note: You need mongo client to connect to mongo db cloud using below command.
 # REST End Points:
 ## Post Ad Campaign API 
 ### http://ec2-35-166-199-169.us-west-2.compute.amazonaws.com:8080/ad      `(Can't create multiple ads using same partnerId)`
-### http://ec2-35-166-199-169.us-west-2.compute.amazonaws.com:8080/ad?multiple=true   `(Can create multiple ads using same partnerId)`
+http://ec2-35-166-199-169.us-west-2.compute.amazonaws.com:8080/ad?multiple=true   `(Can create multiple ads using same partnerId)`
 ### Method: GET
 ### Request Body:
 {
