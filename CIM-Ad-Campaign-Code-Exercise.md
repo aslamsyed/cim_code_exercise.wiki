@@ -4,10 +4,10 @@ Technologies used: Java, REST, Spring Boot, MongoDB, Cloud
 
 Overview: This is a spring boot application deployed in AWS which talks to Mongo DB in the cloud environment and exposes the REST end points. 
 
-### Hardware:
-#### AWS EC2 Instance is used to deploy the Spring Boot application.
-#### Mongo Lab Cloud Instance has been used to store the data
-#### Mongo Database Details: 
+# Hardware:
+## AWS EC2 Instance is used to deploy the Spring Boot application.
+## Mongo Lab Cloud Instance has been used to store the data
+### Mongo Database Details: 
 Note: You need mongo client to connect to mongo db cloud using below command.
 
 `mongo ds137729.mlab.com:37729/cim -u cim_user -p cim_password`
