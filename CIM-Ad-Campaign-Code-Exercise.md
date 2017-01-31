@@ -12,8 +12,8 @@ Note: You need mongo client to connect to mongo db cloud using below command.
 
 # REST End Points:
 ## Post Ad Campaign API 
-### http://localhost:8080/ad      `(Can't create multiple ads using same partnerId)`
-### http://localhost:8080/ad?multiple=true   `(Can create multiple ads using same partnerId)`
+### http://ec2-35-166-199-169.us-west-2.compute.amazonaws.com:8080/ad      `(Can't create multiple ads using same partnerId)`
+### http://ec2-35-166-199-169.us-west-2.compute.amazonaws.com:8080/ad?multiple=true   `(Can create multiple ads using same partnerId)`
 ### Method: GET
 ### Request Body:
 {
@@ -36,7 +36,7 @@ Note: You need mongo client to connect to mongo db cloud using below command.
 }
 
 ## GET All Ads by PartnerId API 
-http://localhost:8080/ads/100     `(Return all the ads for the partnerId)`
+http://ec2-35-166-199-169.us-west-2.compute.amazonaws.com:8080/ads/100     `(Return all the ads for the partnerId)`
 ### Method: GET
 ### Response:[
   {
@@ -56,7 +56,7 @@ http://localhost:8080/ads/100     `(Return all the ads for the partnerId)`
 ]
 
 ## GET Active Ads By PartnerId API 
-http://localhost:8080/active/ads/100     `(Return all the ads for the partner Id)`
+http://ec2-35-166-199-169.us-west-2.compute.amazonaws.com:8080/active/ads/100     `(Return all the ads for the partner Id)`
 ### Method: GET
 ### Response:[
   {
@@ -76,7 +76,7 @@ http://localhost:8080/active/ads/100     `(Return all the ads for the partner Id
 ]
 
 ## GET Active Ads By PartnerId API 
-http://localhost:8080/ads/all     `(Return all the ads in the database)`
+http://ec2-35-166-199-169.us-west-2.compute.amazonaws.com:8080/ads/all     `(Return all the ads in the database)`
 ### Method: GET
 ### Response:[
   {
